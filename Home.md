@@ -5,9 +5,11 @@
 * Names appear in alphabetical order within their section.
 
 * ...
-
+<br>
 
 ## Links to be mentioned:
+
+*Not all links might be available for every name.*
 
 * Link to page in English Wikipedia.
 
