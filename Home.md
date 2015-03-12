@@ -4,7 +4,8 @@
 
 * Names appear in alphabetical order within their section.
 
-* ...
+* Links are listed of the end of each entry.
+
 <br>
 
 ## Links to be mentioned:
