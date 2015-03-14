@@ -14,9 +14,9 @@
 
 * Link to page in English Wikipedia.
 
-* For Java technologies: Link to Java Specification Request (JSR).
+* For Java technologies: Link to Java Specification Request (JSR) or Class/Interface in API-Doc.
 
-* Link to website of the product or project. 
+* Link to the homepage of the product or project. 
 
 <br>
 
