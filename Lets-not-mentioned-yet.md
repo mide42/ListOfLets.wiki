@@ -3,3 +3,7 @@
 - [ ] Weblets, see [this wikipedia article](http://en.wikipedia.org/wiki/Weblet).
 
 - [ ] Cloudlets, see [this research project](http://elijah.cs.cmu.edu).
+
+
+<br>
+Maybe add further section dedicated to "lets" comming from research projects.
