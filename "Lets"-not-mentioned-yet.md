@@ -6,6 +6,8 @@
 
 - [ ] Movelets, see [web site by *movilizier.com*](http://movilizer.com/understand-it/).
 
+- [ ] Sitelet, see [this wikipedia article](http://en.wikipedia.org/wiki/Sitelet).
+
 
 <br>
 Maybe add further section dedicated to "lets" comming from research projects.
