@@ -20,3 +20,14 @@
 
 <br>
 
+## *"-lets"* outside of computer science
+
+In ordinary English *"-let"* is a *diminutive suffix*, e.g. added to the end of a word that describes something small.
+
+Examples:
+* Booklet: A small book.
+* Droplet: A small drop, e.g. a small drop of water.
+* Starlet: A young person working in the entertainment industry (e.g., actor or singer), who is not (yet) a real *"star"*. 
+
+<br>
+See also the [article on suffix *"-lets"*](http://en.wiktionary.org/wiki/-let) in Wiktionary.
