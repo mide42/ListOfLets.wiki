@@ -10,6 +10,8 @@
 
 - [ ] Sitelet, see [this Wikipedia article](http://en.wikipedia.org/wiki/Sitelet).
 
+- [ ] Maplet, see [this Wiktiionary entry)(http://en.wiktionary.org/wiki/maplet), has to to with the computer algebra system *Maple*.
+
 
 <br>
 Maybe add further section dedicated to *"-Lets"* comming from research projects.
