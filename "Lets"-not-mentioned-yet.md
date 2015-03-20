@@ -1,3 +1,5 @@
+- [ ] Portlets, see [this wikipedia article](http://en.wikipedia.org/wiki/Portlet).
+
 - [ ] Carlets, see [this blog article on *java.net*](https://weblogs.java.net/blog/alanwilliamson/archive/2003/12/we_have_applets.html).
 
 - [ ] Weblets, see [this wikipedia article](http://en.wikipedia.org/wiki/Weblet).
