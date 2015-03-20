@@ -1,15 +1,15 @@
-- [ ] Portlets, see [this wikipedia article](http://en.wikipedia.org/wiki/Portlet).
+- [ ] Portlets, see [this Wikipedia article](http://en.wikipedia.org/wiki/Portlet).
 
 - [ ] Carlets, see [this blog article on *java.net*](https://weblogs.java.net/blog/alanwilliamson/archive/2003/12/we_have_applets.html).
 
-- [ ] Weblets, see [this wikipedia article](http://en.wikipedia.org/wiki/Weblet).
+- [ ] Weblets, see [this Wikipedia article](http://en.wikipedia.org/wiki/Weblet).
 
 - [ ] Cloudlets, see [this research project](http://elijah.cs.cmu.edu).
 
 - [ ] Movelets, see [web site by *movilizier.com*](http://movilizer.com/understand-it/).
 
-- [ ] Sitelet, see [this wikipedia article](http://en.wikipedia.org/wiki/Sitelet).
+- [ ] Sitelet, see [this Wikipedia article](http://en.wikipedia.org/wiki/Sitelet).
 
 
 <br>
-Maybe add further section dedicated to "lets" comming from research projects.
+Maybe add further section dedicated to *"-Lets"* comming from research projects.
