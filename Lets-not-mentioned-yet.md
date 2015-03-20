@@ -4,6 +4,8 @@
 
 - [ ] Cloudlets, see [this research project](http://elijah.cs.cmu.edu).
 
+- [ ] Movelets, see [web site by *movilizier.com*](http://movilizer.com/understand-it/).
+
 
 <br>
 Maybe add further section dedicated to "lets" comming from research projects.
