@@ -4,8 +4,6 @@
 
 - [ ] Cloudlets, see [this research project](http://elijah.cs.cmu.edu).
 
-- [ ] Movelets, see [web site by *movilizier.com*](http://movilizer.com/understand-it/).
-
 - [ ] Sitelet, see [this Wikipedia article](http://en.wikipedia.org/wiki/Sitelet).
 
 
