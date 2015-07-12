@@ -27,6 +27,7 @@ In ordinary English *"-let"* is a *diminutive suffix*, e.g. added to the end of 
 Examples:
 * Booklet: A small book.
 * Droplet: A small drop, e.g. a small drop of water.
+* Flatlet: A small flat (apartment).
 * Starlet: A young person working in the entertainment industry (e.g., actor or singer), who is not (yet) a real *"star"*. 
 
 <br>
