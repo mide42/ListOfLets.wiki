@@ -30,7 +30,9 @@ Examples:
 * Starlet: A young person working in the entertainment industry (e.g., actor or singer), who is not (yet) a real *"star"*. 
 
 <br>
-See also the [article on the suffix *"-let"*](http://en.wiktionary.org/wiki/-let) in Wiktionary.
+See also the following links on Wiktionary:
+* [Article on the suffix *"-let"*](http://en.wiktionary.org/wiki/-let).
+* [List of words suffixed with *"-let"*](https://en.wiktionary.org/wiki/Category:English_words_suffixed_with_-let),
 
 <br>
 
