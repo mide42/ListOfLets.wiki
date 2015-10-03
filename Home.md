@@ -39,4 +39,6 @@ See also the following links on Wiktionary:
 
 ## Miscellaneous
 
-[Question on *answers.yahoo.com*](https://in.answers.yahoo.com/question/index?qid=20130427103125AAlqkn8) on the meaning of the *"let"* in Applet, Servlet, etc.
+* [Question on *answers.yahoo.com*](https://in.answers.yahoo.com/question/index?qid=20130427103125AAlqkn8) on the meaning of the *"let"* in Applet, Servlet, etc.
+
+* *"GDesklet"* is mentioned on page 77, issue 3/2007 of German computer magazine *"PCWelt Linux"* 
