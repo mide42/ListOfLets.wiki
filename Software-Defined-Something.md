@@ -1,4 +1,4 @@
-Collection of technology terms starting with "Software Defined ..."
+Collection of technology terms starting with _"Software Defined ..."_.
 
 
 # Software Defined Radio
@@ -12,3 +12,4 @@ Collection of technology terms starting with "Software Defined ..."
 
 
 # Software Defined Batteries
+[Article on _pcworld.com_ (October 2015)](http://www.pcworld.com/article/2988945/mobile/microsoft-tesla-say-software-defined-batteries-could-mix-and-match-power-on-the-fly.html)
