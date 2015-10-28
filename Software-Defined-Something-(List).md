@@ -13,3 +13,7 @@ Collection of technology terms starting with _"Software Defined ..."_.
 
 # Software Defined Batteries
 [Article on _pcworld.com_ (October 2015)](http://www.pcworld.com/article/2988945/mobile/microsoft-tesla-say-software-defined-batteries-could-mix-and-match-power-on-the-fly.html)
+
+
+# Software Defined Business Processes
+[Article on _zdnet.com_ (September 2015)](http://www.zdnet.com/article/the-software-defined-business/)
