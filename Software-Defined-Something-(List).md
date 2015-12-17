@@ -17,3 +17,7 @@ Collection of technology terms starting with _"Software Defined ..."_.
 
 # Software Defined Business Processes
 [Article on _zdnet.com_ (September 2015)](http://www.zdnet.com/article/the-software-defined-business/)
+
+# Software Defined Wide Area Network (WAN)
+
+Article in iX 1/2016, p. 112 (one page).
