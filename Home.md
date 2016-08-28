@@ -24,7 +24,7 @@
 
 In ordinary English *"-let"* is a *diminutive suffix*, e.g. added to the end of a word that describes something small.
 
-Examples:
+**Examples:**
 * Booklet: A small book.
 * Droplet: A small drop, e.g. a small drop of water.
 * Flatlet: A small flat (apartment).
@@ -33,12 +33,20 @@ Examples:
 <br>
 See also the following links on Wiktionary:
 * [Article on the suffix *"-let"*](http://en.wiktionary.org/wiki/-let).
-* [List of words suffixed with *"-let"*](https://en.wiktionary.org/wiki/Category:English_words_suffixed_with_-let),
+* [List of words suffixed with *"-let"*](https://en.wiktionary.org/wiki/Category:English_words_suffixed_with_-let).
 
 <br>
 
-## Miscellaneous
+## Questions on Question-and-Answer-Sites
 
-* [Question on *answers.yahoo.com*](https://in.answers.yahoo.com/question/index?qid=20130427103125AAlqkn8) on the meaning of the *"let"* in Applet, Servlet, etc.
+* [Question on *answers.yahoo.com*: *"What is let in applet, servlet, midlet, portlet, sitelet etc mean?"*](https://in.answers.yahoo.com/question/index?qid=20130427103125AAlqkn8)
+
+* [Question on *stackoverflow.com:* *"Why let word added to servlet,applet,cmdlet?"*](http://stackoverflow.com/questions/38586577/why-let-word-added-to-servlet-applet-cmdlet)
+
+<br>
+
+## References in print magazines
 
 * *"GDesklet"* is mentioned on page 77, issue 3/2007 of German computer magazine *"PCWelt Linux"* 
+
+* ...
