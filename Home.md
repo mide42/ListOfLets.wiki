@@ -39,7 +39,7 @@ See also the following links on Wiktionary:
 
 ## Questions on Question-and-Answer-Sites
 
-* [Question on *answers.yahoo.com*: *"What is let in applet, servlet, midlet, portlet, sitelet etc mean?"*](https://in.answers.yahoo.com/question/index?qid=20130427103125AAlqkn8)
+* [Question on *answers.yahoo.com*: *"What [does] let in applet, servlet, midlet, portlet, sitelet etc mean?"*](https://in.answers.yahoo.com/question/index?qid=20130427103125AAlqkn8)
 
 * [Question on *stackoverflow.com:* *"Why let word added to servlet,applet,cmdlet?"*](http://stackoverflow.com/questions/38586577/why-let-word-added-to-servlet-applet-cmdlet)
 
