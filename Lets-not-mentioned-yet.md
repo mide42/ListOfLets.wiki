@@ -6,8 +6,6 @@
 
 - [ ] Sitelet, see [this Wikipedia article](http://en.wikipedia.org/wiki/Sitelet).
 
-- [ ] Zimlets, see [this page titled *"Featured Zimlet Showcase - Plug-ins That Extend Zimbra Collaboration Suite"* on *zimbra.org*](https://zimbra.org/extend/).
-
 
 <br>
 Maybe add further section dedicated to *"-Lets"* comming from research projects.
