@@ -12,6 +12,15 @@ Various query languages with names ending on "QL":
 <br>
 
 
+**SPARQL: Protocol and RDF Query Language**<br>
+[Reference 1](https://www.w3.org/TR/sparql11-overview/)
+<br>
+
 **SQL: Structured Query Language**<br>
 [Reference 1](https://www.w3schools.com/sql/sql_intro.asp)
+<br>
+
+
+**YQL: Yahoo Query Language**<br>
+[Reference 1](https://developer.yahoo.com/yql/)
 <br>
