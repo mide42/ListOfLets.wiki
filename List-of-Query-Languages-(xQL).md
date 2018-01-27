@@ -7,6 +7,11 @@ Various query languages with names ending on "QL":
 <br>
 
 
+**GraphQL**<br>
+[Reference 1](http://graphql.org/learn/)
+<br>
+
+
 **JQL: Jira Query Language**<br>
 [Reference 1](https://www.atlassian.com/blog/jira-software/jql-the-most-flexible-way-to-search-jira-14)
 <br>
