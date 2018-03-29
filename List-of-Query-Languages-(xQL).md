@@ -12,6 +12,11 @@ Various query languages with names ending on "QL":
 <br>
 
 
+**HiveQL**<br>
+[Reference 1](https://www.tutorialspoint.com/hive/index.htm)
+<br>
+
+
 **JQL: Jira Query Language**<br>
 [Reference 1](https://www.atlassian.com/blog/jira-software/jql-the-most-flexible-way-to-search-jira-14)
 <br>
