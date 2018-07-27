@@ -22,6 +22,11 @@ Various query languages with names ending on "QL":
 <br>
 
 
+**PromQL: Prometheus Query Language**<br>
+[Reference 1](https://medium.com/@amimahloof/kubernetes-promql-prometheus-cpu-aggregation-walkthrough-2c6fd2f941eb), [Reference 2](https://prometheus.io/docs/prometheus/latest/querying/basics/)
+<br>
+
+
 **SPARQL: Protocol and RDF Query Language**<br>
 [Reference 1](https://www.w3.org/TR/sparql11-overview/)
 <br>
