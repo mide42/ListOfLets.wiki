@@ -1,6 +1,9 @@
 Various query languages with names ending on "QL":
 <br><br>
 
+**CQL: Cassandra Query Language**<br>
+[Reference 1](http://cassandra.apache.org/doc/4.0/cql/),
+[Reference 2](https://docs.datastax.com/en/cql/3.1/cql/cql_intro_c.html)
 
 **CMISQL: CMIS Query Language**<br>
 [Reference 1](http://www.oldschooltechie.com/blog/2009/11/23/cmis-query-language)
