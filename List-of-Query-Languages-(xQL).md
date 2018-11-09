@@ -23,6 +23,12 @@ This page contains a list of various *Query Languages* with names ending on *"QL
 <br><br>
 
 
+**HQL (Hibernate Query Language)**<br>
+[Reference 1](http://docs.jboss.org/hibernate/orm/5.3/userguide/html_single/Hibernate_User_Guide.html#hql)
+<br><br>
+
+
+
 **JPQL: JPA Query Language**<br>
 "JPA" stands for [*Java Persistence API*](https://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html).<br>
 [Reference 1](https://www.objectdb.com/java/jpa/query/api),
