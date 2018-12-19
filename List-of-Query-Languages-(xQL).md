@@ -28,7 +28,6 @@ This page contains a list of various *Query Languages* with names ending on *"QL
 <br><br>
 
 
-
 **JPQL: JPA Query Language**<br>
 "JPA" stands for [*Java Persistence API*](https://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html).<br>
 [Reference 1](https://www.objectdb.com/java/jpa/query/api),
@@ -38,6 +37,11 @@ This page contains a list of various *Query Languages* with names ending on *"QL
 
 **JQL: Jira Query Language**<br>
 [Reference 1](https://www.atlassian.com/blog/jira-software/jql-the-most-flexible-way-to-search-jira-14)
+<br><br>
+
+
+**KSQL: Kafka SQL**<br>
+[Reference 1](https://www.confluent.io/product/ksql/), [Reference 2](https://www.zdnet.com/article/ksql-kafka-gets-sql/)
 <br><br>
 
 
