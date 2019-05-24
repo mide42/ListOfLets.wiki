@@ -61,6 +61,11 @@ This page contains a list of various *Query Languages* with names ending on *"QL
 <br><br>
 
 
+**USQL: User Session Query Language (for Dynatrace)**<br>
+[Reference 1](https://www.dynatrace.com/news/blog/usql-goes-ga-data-driven-decisions-with-powerful-queries-and-advanced-dashboarding/), [Reference 2](https://www.dynatrace.com/support/help/how-to-use-dynatrace/real-user-monitoring/how-to-use-real-user-monitoring/cross-application-user-session-analytics/custom-queries-segmentation-and-aggregation-of-session-data/)
+<br><br>
+
+
 **YQL: Yahoo Query Language**<br>
 [Reference 1](https://developer.yahoo.com/yql/)
 <br><br>
