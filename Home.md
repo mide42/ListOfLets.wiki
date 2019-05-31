@@ -47,8 +47,3 @@ See also the following links on Wiktionary:
 
 <br>
 
-## References in print magazines
-
-* *"GDesklet"* is mentioned on page 77, issue 3/2007 of German computer magazine *"PCWelt Linux"* 
-
-* ...
